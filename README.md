@@ -1,5 +1,7 @@
 # BriefReady · Clear before you build
 
+The full updated website is available in [Dheekshith-1818/Breafready](https://github.com/Dheekshith-1818/Breafready). For deployment from this copy, follow [Deploy from this repository](DEPLOY_FROM_THIS_REPOSITORY.md). Use the repository root and `main`; supply the existing authorized service environment values privately in your hosting settings.
+
 Round 3 development: see [repository audit and prioritized roadmap](ROUND3_AUDIT.md) and [test results and remaining release gates](ROUND3_TEST_RESULTS.md). Core access remains account-free. Run `pnpm test:round3` with a local server on port 3001 for deterministic guest and failure-recovery browser checks; its AI responses are test doubles.
 
 Guest work runs locally. The development workspace can connect to the existing dedicated BriefReady Supabase project. See PROGRESS.md and TEST_RESULTS.md for verified coverage.
